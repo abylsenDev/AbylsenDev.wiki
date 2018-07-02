@@ -18,4 +18,4 @@ Voici les différentes technologies que nous avons intégrées à la solution :
 
 # ARCHITECTURE
 
-!https://drive.google.com/file/d/1yQ2_E7dHI68Lq61OF43Fr4qP3bc4jT-q/view?usp=sharing!
+![Architecture](https://drive.google.com/file/d/1yQ2_E7dHI68Lq61OF43Fr4qP3bc4jT-q/view?usp=sharing)
