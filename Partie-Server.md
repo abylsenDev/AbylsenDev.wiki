@@ -18,4 +18,12 @@ Voici les différentes technologies que nous avons intégrées à la solution :
 
 # ARCHITECTURE
 
-![Architecture](https://github.com/abylsenDev/Wiki/Graphs/Server-achitecture.png)
+![Architecture](https://github.com/abylsenDev/AbylsenDev/blob/master/Wiki/Graphs/Server-achitecture.png)
+
+C'est un projet Maven, 
+Le GroupId du projet est "AbylsenGroup" et l'artifactId est "AbylsenAp"
+
+L'utilitaire Log4J permet à l'application de gérer l’écriture dans des fichiers "Logs". Ils se trouvent dans ce dossier : C:/AbylsenLog/
+Aujourd'hui il n'existe qu'un seul fichier log. Mais le but est de dispatcher les logs dans le bon fichiers. Par exemple tout les logs que les Interceptors écriront, devraient se trouver dans un fichiers "Interceptors.logs". De plus il n'y a pas de gestion de date de logs.
+
+Pour faciliter la programmation, nous avons mis tous les objets qui seront transmis aux clients dans un projet à part. Comme cela nous pourrons alors récupérer tous les objets dans l'applications clients. et les deux partis seront aux courants des changements. 
