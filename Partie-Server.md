@@ -26,4 +26,10 @@ Le GroupId du projet est "AbylsenGroup" et l'artifactId est "AbylsenAp"
 L'utilitaire Log4J permet à l'application de gérer l’écriture dans des fichiers "Logs". Ils se trouvent dans ce dossier : C:/AbylsenLog/
 Aujourd'hui il n'existe qu'un seul fichier log. Mais le but est de dispatcher les logs dans le bon fichiers. Par exemple tout les logs que les Interceptors écriront, devraient se trouver dans un fichiers "Interceptors.logs". De plus il n'y a pas de gestion de date de logs.
 
-Pour faciliter la programmation, nous avons mis tous les objets qui seront transmis aux clients dans un projet à part. Comme cela nous pourrons alors récupérer tous les objets dans l'applications clients. et les deux partis seront aux courants des changements. 
+Les différentes requêtes et réponses se trouvent dans le projet AbylsenClassLibrary. Ceci facilite la programmation d'un client. Car elle possédera tout les objets pour pouvoir communiquer avec le serveur, et sera tenu au courant des modifications. 
+
+# SECURITE
+
+Pour sécuriser notre serveur, nous avons implémenter 2 stratégies : 
+ - les clés Api (API Key) : chaque client doit être en possession d'un clé API pour pouvoir communiquer avec le serveur. À chaques requêtes envoyés le serveur contrôlera le champs "apiKey" dans l'entête de la requête. Si elle n'existe pas ou ne correspond pas à une clé enregistrer en base de données, alors le serveur refusera la communication avec le client. Cette stratégie bloque les client frauduleux, qu'Abylsen n'a pas autorisé. 
+- les jetons authentification (Token Id) : pour gérer les sessions utilisateurs (connections -> déconnexion) notre serveur généres des Token ID suivant le [format JWT](https://jwt.io) (Java Web Token). Let Java Web Token possédera toute les informations de sessions d'un utilisateur (l'email, le mot de passe, et la date de fin de session). À chaque requête que le serveur reçoit et qui demande une connexion, nous vérifions si l'utilisateur est bien connecter grâce au Token Id qui se trouve dans l'entête de la requête. Si la session est ok le serveur ttaite la requête, sinon le serveur refuse la communication. Cette stratégie permet de sécuriser les données. De plus nous pourrons à l'avenir ajouter la notion de droits utilisateurs (certaines fonctions ne pourront être utilisées que si l'utilisateur a des droits de manager, ou de consultant...).
