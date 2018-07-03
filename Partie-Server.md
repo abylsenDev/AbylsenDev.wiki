@@ -28,6 +28,14 @@ Aujourd'hui il n'existe qu'un seul fichier log. Mais le but est de dispatcher le
 
 Les différentes requêtes et réponses se trouvent dans le projet AbylsenClassLibrary. Ceci facilite la programmation d'un client. Car elle possédera tout les objets pour pouvoir communiquer avec le serveur, et sera tenu au courant des modifications. 
 
+# INTERCEPTEURS : COMMENT VERIFIER SI LA REQUETE EST VALIDE ?
+
+Les intercepteurs sont des objets qui permette d'encapsuler la requête. Elle se compose de 3 fonctions (PostHandle, AfterCompletion et PostHandle). Les intercepteurs permettent de faire un traitement sur la requètes avant de la rediriger au Controller, et avant l'envoi de la réponse au client.
+
+Voici un schéma qui démontre le fonctionnement d'un Interceptor : 
+ 
+![Interceptors-Example](https://github.com/abylsenDev/AbylsenDev/blob/master/Wiki/Graphs/Interceptors.png)
+
 # SECURITE
 
 Pour sécuriser notre serveur, nous avons implémenter 2 stratégies : 
