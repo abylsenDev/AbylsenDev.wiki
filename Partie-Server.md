@@ -34,11 +34,11 @@ Aujourd'hui il n'existe qu'un seul fichier log. Mais le but est de dispatcher le
 
 Les différentes requêtes et réponses se trouvent dans le projet AbylsenClassLibrary. Ceci facilite la programmation d'un client. Car elle possédera tout les objets pour pouvoir communiquer avec le serveur, et sera tenu au courant des modifications. Pour pouvoir l'intégrer à un projet, il faut l'ajouter aux dépendances Maven comme ceci : 
 
-`<dependency>`
-   `<groupId>AbylsenDev</groupId>`
-   `<artifactId>AbylsenClassLibrary</artifactId>`
-   `<version>0.0.1-SNAPSHOT</version>`
-`</dependency>`
+`<dependency>
+   <groupId>AbylsenDev</groupId>
+   <artifactId>AbylsenClassLibrary</artifactId>
+   <version>0.0.1-SNAPSHOT</version>
+</dependency>`
 
 # INTERCEPTEURS : COMMENT VERIFIER SI LA REQUETE EST VALIDE ?
 
