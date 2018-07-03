@@ -2,11 +2,11 @@
 
 Pour l'application Abylsen, il faut un serveur. Grâce à Java et le framework Spring, créer un web service est devenu facile.
 
-Cette application comporte les différentes logiques métier et l'interface avec la base de données. 
+Cette application comporte les différentes logiques métiers et l'interface avec la base de données. 
 
-Le server communiquera les informations grâce à JSON.
+Le server communiquera les informations grâce au format JSON.
 
-# TECHNOLOGIES UTILISES
+# TECHNOLOGIES UTILISEES
 
 Voici les différentes technologies que nous avons intégrées à la solution : 
 
@@ -21,12 +21,24 @@ Voici les différentes technologies que nous avons intégrées à la solution :
 ![Architecture](https://github.com/abylsenDev/AbylsenDev/blob/master/Wiki/Graphs/Server-achitecture.png)
 
 C'est un projet Maven, 
-Le GroupId du projet est "AbylsenGroup" et l'artifactId est "AbylsenAp"
+Le GroupId du projet est "AbylsenGroup" et l'artifactId est "AbylsenApi" : 
+`<dependency>`
+   `<groupId>AbylsenGroup</groupId>`
+   `<artifactId>AbylsenApi</artifactId>`
+   `<version>0.0.1-SNAPSHOT</version>`
+`</dependency>`
 
 L'utilitaire Log4J permet à l'application de gérer l’écriture dans des fichiers "Logs". Ils se trouvent dans ce dossier : C:/AbylsenLog/
-Aujourd'hui il n'existe qu'un seul fichier log. Mais le but est de dispatcher les logs dans le bon fichiers. Par exemple tout les logs que les Interceptors écriront, devraient se trouver dans un fichiers "Interceptors.logs". De plus il n'y a pas de gestion de date de logs.
 
-Les différentes requêtes et réponses se trouvent dans le projet AbylsenClassLibrary. Ceci facilite la programmation d'un client. Car elle possédera tout les objets pour pouvoir communiquer avec le serveur, et sera tenu au courant des modifications. 
+Aujourd'hui il n'existe qu'un seul fichier log. Mais le but est de dispatcher les logs dans les bon fichiers. Par exemple tout les logs qui proviennent des Interceptors , devraient se trouver dans un fichiers "Interceptors.logs". De plus il n'y a pas de gestion de date de logs.
+
+Les différentes requêtes et réponses se trouvent dans le projet AbylsenClassLibrary. Ceci facilite la programmation d'un client. Car elle possédera tout les objets pour pouvoir communiquer avec le serveur, et sera tenu au courant des modifications. Pour pouvoir l'intégrer à un projet, il faut l'ajouter aux dépendances Maven comme ceci : 
+
+`<dependency>`
+   `<groupId>AbylsenDev</groupId>`
+   `<artifactId>AbylsenClassLibrary</artifactId>`
+   `<version>0.0.1-SNAPSHOT</version>`
+`</dependency>`
 
 # INTERCEPTEURS : COMMENT VERIFIER SI LA REQUETE EST VALIDE ?
 
