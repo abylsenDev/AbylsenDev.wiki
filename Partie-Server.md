@@ -22,11 +22,11 @@ Voici les différentes technologies que nous avons intégrées à la solution :
 
 C'est un projet Maven, 
 Le GroupId du projet est "AbylsenGroup" et l'artifactId est "AbylsenApi" : 
-`<dependency>`
-   `<groupId>AbylsenGroup</groupId>`
-   `<artifactId>AbylsenApi</artifactId>`
-   `<version>0.0.1-SNAPSHOT</version>`
-`</dependency>`
+`<dependency>
+   <groupId>AbylsenGroup</groupId>
+   <artifactId>AbylsenApi</artifactId>
+   <version>0.0.1-SNAPSHOT</version>
+</dependency>`
 
 L'utilitaire Log4J permet à l'application de gérer l’écriture dans des fichiers "Logs". Ils se trouvent dans ce dossier : C:/AbylsenLog/
 
